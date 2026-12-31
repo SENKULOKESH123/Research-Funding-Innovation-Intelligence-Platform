@@ -1,4 +1,4 @@
-# Research Funding & Innovation Intelligence Platform
+﻿# Research Funding & Innovation Intelligence Platform
 
 Built during the **Infosys Springboard Virtual Internship 7.0 (Batch 3)**.
 
@@ -91,8 +91,8 @@ Requirements: Python 3.11 or newer. SQLite is the default database; no server to
 install.
 
 ```bash
-git clone https://github.com/SENKULOKESH123/Research-Funding-Innovation-Intelligence-Platform.git
-cd Research-Funding-Innovation-Intelligence-Platform
+git clone https://github.com/SENKULOKESH123/research-funding-platform.git
+cd research-funding-platform
 pip install -r requirements.txt
 uvicorn app.main:app --reload
 ```
@@ -176,29 +176,29 @@ per test:
 ## Project layout
 
 ```
-Research-Funding-Innovation-Intelligence-Platform/
-├── app/
-│   ├── main.py              FastAPI factory, mounts every module and the dashboard
-│   ├── models.py            User, ResearchProfile, Paper, Publication, Patent,
-│   │                        Technology, Grant, SavedSearch, Subscription,
-│   │                        Notification, AnalysisRun, AuditLog
-│   ├── schemas.py           Request models and validators
-│   ├── seed.py              Loads docs/data on first start
-│   ├── core/                config, database session, password hashing and JWT
-│   ├── api/                 One file per module
-│   └── services/            grants, trends, patents, technology, scoring,
-│                            commercial, reports, insights, trl, summariser
-├── frontend/                index.html, styles.css, app.js (no build step)
-├── docs/
-│   ├── API_REFERENCE.md     Every route
-│   ├── DATABASE_SCHEMA.md   Tables and relationships
-│   ├── MODULE_1_AUTHENTICATION.md
-│   └── data/                Demo dataset
-├── tests/                   109 tests
-├── .github/workflows/ci.yml Compile check, JS syntax check, pytest
-├── Dockerfile
-├── docker-compose.yml
-└── requirements.txt
+research-funding-platform/
+â”œâ”€â”€ app/
+â”‚   â”œâ”€â”€ main.py              FastAPI factory, mounts every module and the dashboard
+â”‚   â”œâ”€â”€ models.py            User, ResearchProfile, Paper, Publication, Patent,
+â”‚   â”‚                        Technology, Grant, SavedSearch, Subscription,
+â”‚   â”‚                        Notification, AnalysisRun, AuditLog
+â”‚   â”œâ”€â”€ schemas.py           Request models and validators
+â”‚   â”œâ”€â”€ seed.py              Loads docs/data on first start
+â”‚   â”œâ”€â”€ core/                config, database session, password hashing and JWT
+â”‚   â”œâ”€â”€ api/                 One file per module
+â”‚   â””â”€â”€ services/            grants, trends, patents, technology, scoring,
+â”‚                            commercial, reports, insights, trl, summariser
+â”œâ”€â”€ frontend/                index.html, styles.css, app.js (no build step)
+â”œâ”€â”€ docs/
+â”‚   â”œâ”€â”€ API_REFERENCE.md     Every route
+â”‚   â”œâ”€â”€ DATABASE_SCHEMA.md   Tables and relationships
+â”‚   â”œâ”€â”€ MODULE_1_AUTHENTICATION.md
+â”‚   â””â”€â”€ data/                Demo dataset
+â”œâ”€â”€ tests/                   109 tests
+â”œâ”€â”€ .github/workflows/ci.yml Compile check, JS syntax check, pytest
+â”œâ”€â”€ Dockerfile
+â”œâ”€â”€ docker-compose.yml
+â””â”€â”€ requirements.txt
 ```
 
 ## Documentation
@@ -237,4 +237,4 @@ MIT. See [LICENSE](./LICENSE).
 
 ---
 
-**Author:** Senku Lokesh · **Version:** 1.0.0
+**Author:** Senku Lokesh Â· **Version:** 1.0.0
