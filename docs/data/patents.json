@@ -1,0 +1,130 @@
+[
+  {
+    "title": "Microgrid inverter control with adaptive load shedding",
+    "assignee": "Sungrid Power Pvt Ltd",
+    "publication_number": "IN-2024-001122",
+    "year": 2024,
+    "filing_date": "2023-08-11",
+    "classification": "H02J3/38",
+    "technology_domain": "Energy",
+    "abstract": "An inverter controller that sheds non critical load when generation falls.",
+    "keywords": [
+      "solar",
+      "microgrid",
+      "inverter"
+    ],
+    "citations": 11
+  },
+  {
+    "title": "Microgrid load balancing using forecast biasing",
+    "assignee": "Sungrid Power Pvt Ltd",
+    "publication_number": "IN-2025-004410",
+    "year": 2025,
+    "filing_date": "2024-02-02",
+    "classification": "H02J3/00",
+    "technology_domain": "Energy",
+    "abstract": "Load scheduling that biases against forecast error in a microgrid.",
+    "keywords": [
+      "solar",
+      "microgrid",
+      "load"
+    ],
+    "citations": 4
+  },
+  {
+    "title": "Battery cooling plate with serpentine channels",
+    "assignee": "Thermoflex Systems",
+    "publication_number": "IN-2025-009933",
+    "year": 2025,
+    "filing_date": "2024-06-19",
+    "classification": "H01M10/65",
+    "technology_domain": "Energy",
+    "abstract": "A cooling plate geometry for lithium cells at high ambient temperature.",
+    "keywords": [
+      "battery",
+      "thermal",
+      "cooling"
+    ],
+    "citations": 7
+  },
+  {
+    "title": "Blood donor notification over SMS and automated call",
+    "assignee": "LifeLink Health",
+    "publication_number": "IN-2026-000731",
+    "year": 2026,
+    "filing_date": "2025-05-08",
+    "classification": "G16H80/00",
+    "technology_domain": "Health",
+    "abstract": "A method of alerting compatible donors by message and voice call.",
+    "keywords": [
+      "blood",
+      "donor",
+      "sms"
+    ],
+    "citations": 2
+  },
+  {
+    "title": "Retinal image pre-processing for cheap cameras",
+    "assignee": "Visionaid Labs",
+    "publication_number": "IN-2024-007712",
+    "year": 2024,
+    "filing_date": "2023-11-30",
+    "classification": "G06T5/00",
+    "technology_domain": "Health",
+    "abstract": "Normalisation of fundus images captured on low cost cameras.",
+    "keywords": [
+      "retina",
+      "imaging",
+      "screening"
+    ],
+    "citations": 19
+  },
+  {
+    "title": "Soil moisture mesh with adaptive sampling",
+    "assignee": "Farmgrid Analytics",
+    "publication_number": "IN-2025-006120",
+    "year": 2025,
+    "filing_date": "2024-09-14",
+    "classification": "A01G25/16",
+    "technology_domain": "Agriculture",
+    "abstract": "Sensor nodes that change sampling rate based on moisture change.",
+    "keywords": [
+      "soil",
+      "sensor",
+      "agriculture"
+    ],
+    "citations": 5
+  },
+  {
+    "title": "Electrolyser membrane conditioning cycle",
+    "assignee": "Clean Fuels Consortium",
+    "publication_number": "WO-2023-118900",
+    "year": 2023,
+    "filing_date": "2023-01-20",
+    "classification": "C25B1/04",
+    "technology_domain": "Energy",
+    "abstract": "A conditioning cycle that extends membrane life under cycling.",
+    "keywords": [
+      "hydrogen",
+      "electrolyser",
+      "durability"
+    ],
+    "citations": 23
+  },
+  {
+    "title": "Grant call ranking using thematic overlap",
+    "assignee": "Policy Evidence Foundation",
+    "publication_number": "WO-2026-004200",
+    "year": 2026,
+    "filing_date": "2025-07-04",
+    "classification": "G06Q10/06",
+    "technology_domain": "Policy",
+    "abstract": "Ranking funding calls against a researcher profile.",
+    "keywords": [
+      "funding",
+      "matching",
+      "policy"
+    ],
+    "citations": 1
+  }
+]

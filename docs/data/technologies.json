@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Solar microgrid",
+    "domain": "Energy",
+    "description": "Distributed generation and load control in small grids.",
+    "maturity_stage": "pilot",
+    "adoption_score": 62,
+    "growth_score": 71,
+    "keywords": [
+      "solar",
+      "microgrid"
+    ]
+  },
+  {
+    "name": "Battery thermal management",
+    "domain": "Energy",
+    "description": "Cooling and thermal control for lithium cells.",
+    "maturity_stage": "research",
+    "adoption_score": 41,
+    "growth_score": 55,
+    "keywords": [
+      "battery",
+      "thermal",
+      "cooling"
+    ]
+  },
+  {
+    "name": "Hydrogen electrolyser",
+    "domain": "Energy",
+    "description": "Durable membrane stacks under cycling load.",
+    "maturity_stage": "lab validated",
+    "adoption_score": 34,
+    "growth_score": 48,
+    "keywords": [
+      "hydrogen",
+      "electrolyser",
+      "durability"
+    ]
+  },
+  {
+    "name": "Blood donor mobilisation",
+    "domain": "Health",
+    "description": "Matching hospitals with compatible donors by message and voice.",
+    "maturity_stage": "operational",
+    "adoption_score": 58,
+    "growth_score": 44,
+    "keywords": [
+      "blood",
+      "donor",
+      "sms"
+    ]
+  },
+  {
+    "name": "Retinal screening AI",
+    "domain": "Health",
+    "description": "Lightweight image classification for primary care screening.",
+    "maturity_stage": "prototype",
+    "adoption_score": 66,
+    "growth_score": 69,
+    "keywords": [
+      "retina",
+      "imaging",
+      "screening"
+    ]
+  },
+  {
+    "name": "Soil sensor mesh",
+    "domain": "Agriculture",
+    "description": "Low cost field sensors with adaptive sampling.",
+    "maturity_stage": "pilot",
+    "adoption_score": 49,
+    "growth_score": 52,
+    "keywords": [
+      "soil",
+      "sensor",
+      "agriculture"
+    ]
+  }
+]

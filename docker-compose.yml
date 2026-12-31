@@ -1,0 +1,12 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: sqlite:///./research_funding.db
+      SECRET_KEY: ${SECRET_KEY:-change-me-in-production}
+      SEED_ON_START: "1"
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped

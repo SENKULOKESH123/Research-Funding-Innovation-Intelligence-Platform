@@ -1,0 +1,140 @@
+[
+  {
+    "title": "Solar microgrid load balancing with a deployed controller",
+    "abstract": "We report a field trial of a prototype microgrid controller in a rural pilot. Peak load fell by 18 percent. Costs rose by four percent.",
+    "authors": [
+      "S Lokesh",
+      "A Rao"
+    ],
+    "year": 2026,
+    "venue": "IEEE Energy Conference",
+    "doi": "10.1000/energy.2026.001",
+    "keywords": [
+      "solar",
+      "microgrid",
+      "load-balancing"
+    ],
+    "trl": 7,
+    "citations": 14
+  },
+  {
+    "title": "Battery thermal management for high ambient temperatures",
+    "abstract": "A laboratory study of a cooling plate for lithium cells at 45 degrees celsius.",
+    "authors": [
+      "R Menon"
+    ],
+    "year": 2025,
+    "venue": "Journal of Energy Storage",
+    "doi": "10.1000/energy.2025.042",
+    "keywords": [
+      "battery",
+      "thermal",
+      "cooling"
+    ],
+    "trl": 4,
+    "citations": 38
+  },
+  {
+    "title": "SMS and voice alerts to mobilise verified blood donors",
+    "abstract": "A deployed system that matches hospitals with compatible donors by blood group and distance.",
+    "authors": [
+      "S Lokesh"
+    ],
+    "year": 2026,
+    "venue": "Health Informatics Journal",
+    "doi": "10.1000/health.2026.011",
+    "keywords": [
+      "blood",
+      "donor",
+      "sms"
+    ],
+    "trl": 9,
+    "citations": 9
+  },
+  {
+    "title": "Retinal fundus classification with lightweight convolution networks",
+    "abstract": "We report a prototype classifier for diabetic retinopathy screening in primary care.",
+    "authors": [
+      "K Iyer",
+      "S Lokesh"
+    ],
+    "year": 2024,
+    "venue": "Medical Imaging Workshop",
+    "doi": "10.1000/med.2024.007",
+    "keywords": [
+      "retina",
+      "imaging",
+      "screening"
+    ],
+    "trl": 6,
+    "citations": 61
+  },
+  {
+    "title": "Soil moisture sensor mesh for small farms",
+    "abstract": "A field trial of a low cost sensor mesh across twelve plots.",
+    "authors": [
+      "P Nair"
+    ],
+    "year": 2025,
+    "venue": "AgriTech Proceedings",
+    "doi": "10.1000/agri.2025.019",
+    "keywords": [
+      "soil",
+      "sensor",
+      "agriculture"
+    ],
+    "trl": 7,
+    "citations": 6
+  },
+  {
+    "title": "Explainable grant matching for research funding calls",
+    "abstract": "A theoretical framework and simulation for ranking funding calls against research themes.",
+    "authors": [
+      "S Lokesh"
+    ],
+    "year": 2026,
+    "venue": "SciTech Policy Review",
+    "doi": "10.1000/policy.2026.004",
+    "keywords": [
+      "funding",
+      "matching",
+      "policy"
+    ],
+    "trl": 3,
+    "citations": 2
+  },
+  {
+    "title": "Hydrogen electrolyser stack durability under cycling",
+    "abstract": "Laboratory experiments on membrane degradation over one thousand cycles.",
+    "authors": [
+      "M Das"
+    ],
+    "year": 2023,
+    "venue": "International Journal of Hydrogen Energy",
+    "doi": "10.1000/h2.2023.301",
+    "keywords": [
+      "hydrogen",
+      "electrolyser",
+      "durability"
+    ],
+    "trl": 5,
+    "citations": 95
+  },
+  {
+    "title": "Review of technology readiness assessment practice",
+    "abstract": "A survey of TRL practice across public research funders.",
+    "authors": [
+      "A Bose"
+    ],
+    "year": 2022,
+    "venue": "Research Evaluation",
+    "doi": "10.1000/eval.2022.016",
+    "keywords": [
+      "trl",
+      "assessment",
+      "survey"
+    ],
+    "trl": 2,
+    "citations": 44
+  }
+]

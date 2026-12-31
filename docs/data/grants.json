@@ -1,0 +1,108 @@
+[
+  {
+    "title": "Solar Microgrid Demonstration Grants",
+    "funder": "Department of Science and Technology",
+    "funder_type": "government",
+    "country": "India",
+    "amount_inr": 2500000,
+    "deadline": "2027-03-31",
+    "eligibility": "Indian institutions with a proof of concept or prototype.",
+    "themes": [
+      "solar",
+      "microgrid",
+      "load-balancing"
+    ],
+    "url": "https://dst.gov.in/"
+  },
+  {
+    "title": "Clean Energy Pilot Fund",
+    "funder": "Indian Renewable Energy Agency",
+    "funder_type": "government",
+    "country": "India",
+    "amount_inr": 5000000,
+    "deadline": "2027-01-15",
+    "eligibility": "Registered companies and academic partners running a pilot.",
+    "themes": [
+      "solar",
+      "battery",
+      "hydrogen"
+    ],
+    "url": "https://ireda.in/"
+  },
+  {
+    "title": "Digital Health Innovation Challenge",
+    "funder": "National Health Innovation Board",
+    "funder_type": "government",
+    "country": "India",
+    "amount_inr": 1500000,
+    "deadline": "2027-02-20",
+    "eligibility": "Teams with a deployed or pilot health system.",
+    "themes": [
+      "blood",
+      "donor",
+      "sms",
+      "health"
+    ],
+    "url": "https://nhih.gov.in/"
+  },
+  {
+    "title": "AI for Screening Seed Grants",
+    "funder": "Global Research Council",
+    "funder_type": "international",
+    "country": "Global",
+    "amount_inr": 3000000,
+    "deadline": "2026-12-15",
+    "eligibility": "Early career researchers with a prototype model.",
+    "themes": [
+      "imaging",
+      "retina",
+      "screening"
+    ],
+    "url": "https://grc.example.org/"
+  },
+  {
+    "title": "Agriculture Sensor Innovation Award",
+    "funder": "Agri Innovation Mission",
+    "funder_type": "accelerator",
+    "country": "India",
+    "amount_inr": 1200000,
+    "deadline": "2027-04-10",
+    "eligibility": "Startups or student teams with field trial data.",
+    "themes": [
+      "soil",
+      "sensor",
+      "agriculture"
+    ],
+    "url": "https://aim.example.org/"
+  },
+  {
+    "title": "Research Policy and Evidence Fellowship",
+    "funder": "Policy Evidence Foundation",
+    "funder_type": "foundation",
+    "country": "Global",
+    "amount_inr": 800000,
+    "deadline": "2027-05-01",
+    "eligibility": "Researchers working on funding policy or evaluation.",
+    "themes": [
+      "funding",
+      "matching",
+      "policy"
+    ],
+    "url": "https://pef.example.org/"
+  },
+  {
+    "title": "Hydrogen Durability Research Call",
+    "funder": "Clean Fuels Consortium",
+    "funder_type": "industry",
+    "country": "Global",
+    "amount_inr": 4000000,
+    "deadline": "2026-11-30",
+    "eligibility": "Consortium members and academic labs.",
+    "themes": [
+      "hydrogen",
+      "electrolyser",
+      "durability"
+    ],
+    "url": "https://cfc.example.org/"
+  }
+]

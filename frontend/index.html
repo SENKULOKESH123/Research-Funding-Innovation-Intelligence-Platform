@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Research Funding and Innovation Intelligence Platform</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="mark">RF</span>
+        <div>
+          <strong>Innovation Intelligence</strong>
+          <small>Research Funding Platform</small>
+        </div>
+      </div>
+      <nav class="tabs" id="tabs" hidden>
+        <button data-panel="overview" class="active">Overview</button>
+        <button data-panel="funding">Funding</button>
+        <button data-panel="patents">Patents</button>
+        <button data-panel="scoring">Innovation score</button>
+        <button data-panel="alerts">Alerts</button>
+        <button data-panel="reports">Reports</button>
+      </nav>
+      <div class="account" id="account" hidden>
+        <span id="who"></span>
+        <button id="signout" class="ghost">Sign out</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="auth-view" class="card narrow">
+        <h1>Sign in</h1>
+        <p class="muted">The first account created becomes the platform administrator.</p>
+        <div class="switch">
+          <button data-mode="login" class="active">Sign in</button>
+          <button data-mode="register">Create account</button>
+        </div>
+        <form id="auth-form">
+          <label>Email <input id="auth-email" type="email" required /></label>
+          <label id="name-field" hidden>Full name <input id="auth-name" type="text" /></label>
+          <label>Password <input id="auth-password" type="password" required minlength="8" /></label>
+          <label id="institution-field" hidden>Institution
+            <input id="auth-institution" type="text" placeholder="ICFAI University Raipur" />
+          </label>
+          <button type="submit" id="auth-submit">Sign in</button>
+        </form>
+        <p class="message" id="auth-message"></p>
+      </section>
+
+      <div id="app-view" hidden>
+        <section class="panel" data-panel="overview">
+          <div class="cards" id="stat-cards"></div>
+          <div class="grid-2">
+            <div class="card">
+              <h2>Papers per year</h2>
+              <div class="bars" id="trend-bars"></div>
+            </div>
+            <div class="card">
+              <h2>Readiness distribution</h2>
+              <div class="bars" id="trl-bars"></div>
+            </div>
+          </div>
+          <div class="card">
+            <h2>Top funding matches for your profile</h2>
+            <div id="top-grants"></div>
+          </div>
+          <div class="card">
+            <h2>Profile</h2>
+            <form id="profile-form" class="row">
+              <label>Domains (comma separated)
+                <input id="profile-domains" placeholder="energy, health" />
+              </label>
+              <label>Keywords (comma separated)
+                <input id="profile-keywords" placeholder="solar, microgrid" />
+              </label>
+              <label>Organisation <input id="profile-org" /></label>
+              <button type="submit">Save profile</button>
+            </form>
+            <p class="message" id="profile-message"></p>
+          </div>
+        </section>
+
+        <section class="panel" data-panel="funding" hidden>
+          <div class="card">
+            <h2>Funding calls</h2>
+            <div class="row">
+              <label>Search <input id="funding-q" placeholder="microgrid" /></label>
+              <label>Theme <input id="funding-theme" placeholder="solar" /></label>
+              <button id="funding-search">Search</button>
+              <button id="funding-match" class="ghost">Rank against my profile</button>
+            </div>
+            <div id="funding-table"></div>
+          </div>
+        </section>
+
+        <section class="panel" data-panel="patents" hidden>
+          <div class="card">
+            <h2>Patent landscape</h2>
+            <div class="row">
+              <button id="patent-search">Load patents</button>
+              <button id="patent-cluster" class="ghost">Run clustering</button>
+              <button id="patent-competitors" class="ghost">Competitor view</button>
+            </div>
+            <div id="patent-table"></div>
+            <div id="patent-clusters"></div>
+          </div>
+        </section>
+
+        <section class="panel" data-panel="scoring" hidden>
+          <div class="card">
+            <h2>Innovation score</h2>
+            <p class="muted">
+              Weighted model: research novelty 30%, patent strength 20%,
+              technology maturity 15%, market potential 20%, funding relevance 15%.
+            </p>
+            <div id="score-sliders"></div>
+            <div class="score-row">
+              <div class="score-badge" id="score-value">0</div>
+              <div>
+                <strong id="score-band">-</strong>
+                <p class="muted" id="score-note">Move a slider to score an idea.</p>
+              </div>
+              <button id="score-save" class="ghost">Get recommendation</button>
+            </div>
+            <div id="score-breakdown"></div>
+            <div id="recommendation"></div>
+          </div>
+        </section>
+
+        <section class="panel" data-panel="alerts" hidden>
+          <div class="card">
+            <h2>Alert subscriptions</h2>
+            <form id="alert-form" class="row">
+              <label>Kind
+                <select id="alert-kind">
+                  <option value="funding">Funding</option>
+                  <option value="patent">Patent</option>
+                  <option value="technology">Technology</option>
+                  <option value="trend">Research trend</option>
+                </select>
+              </label>
+              <label>Label <input id="alert-label" placeholder="Solar calls" required /></label>
+              <label>Keywords <input id="alert-keywords" placeholder="solar, microgrid" /></label>
+              <button type="submit">Subscribe</button>
+              <button id="alert-run" type="button" class="ghost">Run alerts now</button>
+            </form>
+            <div id="alert-list"></div>
+          </div>
+          <div class="card">
+            <h2>Notifications</h2>
+            <button id="notif-read-all" class="ghost">Mark all read</button>
+            <div id="notif-list"></div>
+          </div>
+        </section>
+
+        <section class="panel" data-panel="reports" hidden>
+          <div class="card">
+            <h2>Export a report</h2>
+            <div class="row">
+              <label>Kind
+                <select id="report-kind">
+                  <option value="innovation_intelligence">Innovation intelligence</option>
+                  <option value="funding">Funding</option>
+                  <option value="patent">Patent</option>
+                  <option value="research_trend">Research trend</option>
+                  <option value="commercialization">Commercialization</option>
+                </select>
+              </label>
+              <button data-format="pdf">Download PDF</button>
+              <button data-format="excel" class="ghost">Download Excel</button>
+            </div>
+            <pre id="report-preview"></pre>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
